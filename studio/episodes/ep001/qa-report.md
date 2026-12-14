@@ -76,3 +76,8 @@ Voice difference, naturalness, pronunciation, cut words, inside-turn caption syn
 Done, no cost: first words start at 1.0 s (was 2.0 s); no caption shorter than 1.4 s; S08 gets a second picture (zoom on the wall switch) in the middle of T7; draft re-rendered as `film/draft-540p.mp4` (309 s).
 Waiting for the user's yes (they cost credits): QA fix 2 (new S14 and S15 stills that match the S01 bridge, TopView about 0.4 credits) and QA fix 5 (add "theo lời kể" to T5, T6, T7, T9 and re-make those voice turns, vidIQ about 20 credits).
 Not fixed: caption timing inside long turns uses character count, not word timing. Needs a listening check.
+
+## Final files (no QA fixes 1 and 2 applied: the user said "don't fix")
+- `film/ep001-wide-1080p.mp4`: 1920x1080, 309 s, -14.0 LUFS, true peak -1.4 dBFS, captions burned in.
+- `film/ep001-tiktok-9x16.mp4`: 1080x1920, 309 s, same audio, blurred background, captions below the picture.
+- Known problems left: S14 and S15 bridge does not match S01; claim wording in T5, T6, T7, T9 not extended; caption timing in long turns is by character count; no lip movement; placeholder music. The mp4 files are not in git (size). Rebuild: `python3 build_draft.py 1920 1080 base-1080p-nocap.mp4` with `NOCAP=1`, then `python3 finalize.py`.

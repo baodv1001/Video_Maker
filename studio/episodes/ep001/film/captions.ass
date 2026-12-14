@@ -1,13 +1,13 @@
 [Script Info]
 ScriptType: v4.00+
-PlayResX: 960
-PlayResY: 540
+PlayResX: 1920
+PlayResY: 1080
 WrapStyle: 0
 
 [V4+ Styles]
 Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
-Style: Linh,DejaVu Sans,28,&H00FFFFFF,&H00FFFFFF,&H00201810,&H80000000,-1,0,0,0,100,100,0,0,1,2.2,0.8,2,76,76,32,1
-Style: Khoa,DejaVu Sans,28,&H0066D4FF,&H0066D4FF,&H00201810,&H80000000,-1,0,0,0,100,100,0,0,1,2.2,0.8,2,76,76,32,1
+Style: Linh,DejaVu Sans,56,&H00FFFFFF,&H00FFFFFF,&H00201810,&H80000000,-1,0,0,0,100,100,0,0,1,2.2,0.8,2,153,153,64,1
+Style: Khoa,DejaVu Sans,56,&H0066D4FF,&H0066D4FF,&H00201810,&H80000000,-1,0,0,0,100,100,0,0,1,2.2,0.8,2,153,153,64,1
 
 [Events]
 Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text

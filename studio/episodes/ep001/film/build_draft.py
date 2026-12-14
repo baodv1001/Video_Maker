@@ -40,7 +40,7 @@ cur='v0'
 for i in range(1,n):
     off=b[i]-XF/2
     filt.append(f"[{cur}][v{i}]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{i}]"); cur=f'x{i}'
-filt.append(f"[{cur}]noise=alls=5:allf=t,fade=t=in:st=0:d=1.2,fade=t=out:st={total-3:.2f}:d=3,ass=captions.ass[vout]")
+filt.append(f"[{cur}]noise=alls=5:allf=t,fade=t=in:st=0:d=1.2,fade=t=out:st={total-3:.2f}:d=3"+('' if os.environ.get('NOCAP') else ',ass=captions.ass')+"[vout]")
 # captions (ASS)
 def chunks(text,maxc=70):
     sents=re.split(r'(?<=[.?!:])\s+',text.strip()); out=[]
