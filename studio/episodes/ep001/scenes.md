@@ -97,3 +97,9 @@ Real quotes from TopView (free to ask):
 - Character faces may drift between stills. The Still Maker checks each still against the sheets and redoes only bad ones (new quote and new yes).
 - Linh and Khoa in the same still (S02, S06, S10) are the highest risk.
 - Vietnamese voice: short test first (see `studio/voices.md`). If it fails, we switch to English.
+
+## Pilot result (S02, S03) — 1K medium, 0.2 credits each
+- Files: `stills/S02.png`, `stills/S03.png` (1360x768). Total spent 0.4 credits.
+- S02: both faces, hair and clothes match the sheets. Same style as the sheets. Khoa is not clearly taller (seated). Linh keeps her hat indoors (fine).
+- S03: strong picture, but more painterly and realistic than the soft 3D sheets. Add "smooth rounded 3D animation look, less photoreal" to metaphor prompts to keep style.
+- Size: 1360x768. Needs 1.41x upscale for 1080p (ffmpeg lanczos in the film step, plus grain). Check on a real draft.
