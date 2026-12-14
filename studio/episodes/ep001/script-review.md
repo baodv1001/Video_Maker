@@ -26,3 +26,7 @@ Lines S01, T2, T6 and S14 are clear and complete. No change.
 - All new claims are still marked as opinions ("theo lời kể", "có người cho rằng"). No new facts outside the brief. Still no harmful detail in T8.
 - Length: about 5,200 characters, about 5.2 minutes of voice (test rate: 261 characters = 15.6 s), plus music at the end. Fits the 6 minute plan. Old script was about 3,650 characters (3.6 min), too short for the shot table.
 - Estimated voice cost: about 55 vidIQ credits (1 credit per 100 characters, per turn rounded up). Balance: 187.
+
+## Full voice made (approved by user)
+- `audio/voice-full.mp3`, 299.8 s (5:00), 5,196 characters, 52 vidIQ credits. Timing per turn: `audio/voice-full-timing.json`. Voices: Linh = Kiều Linh, Khoa = Ninh Đôn.
+- The shot table in `scenes.md` was planned for 6:00. The film builder must retime the shots to this audio and add about 20 to 30 s of music, opening and ending around it.

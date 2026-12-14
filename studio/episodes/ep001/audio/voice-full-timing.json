@@ -1,0 +1,132 @@
+[
+ {
+  "turn": "S01 Linh",
+  "start": 0,
+  "dur": 14.48
+ },
+ {
+  "turn": "T1 Linh",
+  "start": 14.48,
+  "dur": 4.4
+ },
+ {
+  "turn": "T1 Khoa",
+  "start": 18.88,
+  "dur": 25.12
+ },
+ {
+  "turn": "T2 Linh",
+  "start": 44,
+  "dur": 1.6
+ },
+ {
+  "turn": "T2 Khoa",
+  "start": 45.6,
+  "dur": 20.96
+ },
+ {
+  "turn": "T3 Linh",
+  "start": 66.56,
+  "dur": 3.2
+ },
+ {
+  "turn": "T3 Khoa",
+  "start": 69.76,
+  "dur": 18.16
+ },
+ {
+  "turn": "T4 Linh",
+  "start": 87.92,
+  "dur": 2.56
+ },
+ {
+  "turn": "T4 Khoa",
+  "start": 90.48,
+  "dur": 22.24
+ },
+ {
+  "turn": "T5 Linh",
+  "start": 112.72,
+  "dur": 2.88
+ },
+ {
+  "turn": "T5 Khoa",
+  "start": 115.6,
+  "dur": 19.92
+ },
+ {
+  "turn": "T6 Linh",
+  "start": 135.52,
+  "dur": 2.32
+ },
+ {
+  "turn": "T6 Khoa",
+  "start": 137.84,
+  "dur": 20.16
+ },
+ {
+  "turn": "T7 Linh",
+  "start": 158,
+  "dur": 3.44
+ },
+ {
+  "turn": "T7 Khoa",
+  "start": 161.44,
+  "dur": 17.68
+ },
+ {
+  "turn": "T8 Linh",
+  "start": 179.12,
+  "dur": 3.12
+ },
+ {
+  "turn": "T8 Khoa",
+  "start": 182.24,
+  "dur": 22.08
+ },
+ {
+  "turn": "T9 Linh",
+  "start": 204.32,
+  "dur": 3.76
+ },
+ {
+  "turn": "T9 Khoa",
+  "start": 208.08,
+  "dur": 16.4
+ },
+ {
+  "turn": "T10 Linh",
+  "start": 224.48,
+  "dur": 2.32
+ },
+ {
+  "turn": "T10 Khoa",
+  "start": 226.8,
+  "dur": 15.84
+ },
+ {
+  "turn": "T11 Linh",
+  "start": 242.64,
+  "dur": 1.76
+ },
+ {
+  "turn": "T11 Khoa",
+  "start": 244.4,
+  "dur": 21.6
+ },
+ {
+  "turn": "T12 Linh",
+  "start": 266,
+  "dur": 1.76
+ },
+ {
+  "turn": "T12 Khoa",
+  "start": 267.76,
+  "dur": 17.68
+ },
+ {
+  "turn": "S14 Linh",
+  "start": 285.44,
+  "dur": 14.56
+ }
+]
