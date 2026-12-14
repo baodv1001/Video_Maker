@@ -7,6 +7,7 @@ Input: a source video (two people talking). Output: a new episode with our own c
 | 2 | `studio-cast-designer` | model sheet in `review/`, `guest.md` | **User approves cast** |
 | 3 | `studio-scene-designer` | `scenes.md` | User reads scene list |
 | 3b | `studio-still-maker` | TopView stills in `stills/` | **User approves price, then the stills** |
+| 3c | `studio-script-checker` | fixed script in `scenes.md`, `script-review.md` | **User approves script before voice is paid** |
 | 4 | `studio-video-builder` | draft, then final MP4 (uses `cinecode`: stills + camera moves + voice) | |
 | 5 | `studio-qa` | `qa-report.md` | Fix loop, max 2 rounds |
 
