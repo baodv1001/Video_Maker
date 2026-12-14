@@ -79,10 +79,19 @@ Cảm ơn bạn đã xem. Đây là một câu chuyện được dựng lại. C
 ## Credit line (video description)
 "Dựa trên ý chính của cuộc phỏng vấn 'He Turned Down $200 Million To Warn You...' (https://www.youtube.com/watch?v=RYn8d5hmKgw). Nội dung được viết lại, nhân vật hư cấu."
 
-## Cost estimate (not yet approved)
-- Stills: 15 × 0.8 credits = **about 12 credits** (TopView, GPT Image 2, 2K, medium). Exact price comes from a batch quote.
-- Voice test (10 s) and full voice track: vidIQ voiceover. Price not known yet. I will quote before I run it.
-- Music: optional. Price not known yet.
+## Cost estimate (updated, not yet approved)
+Real quotes from TopView (free to ask):
+| Setting | Price per still |
+|---|---|
+| GPT Image 2, 2K, medium (old plan) | 0.8 |
+| GPT Image 2, 1K, medium | **0.2** |
+| GPT Image 2, 1K, low | 0.15 |
+| Seedream 5.5, 1K | 0.2 |
+| Nano Banana 2, 1K | 0.4 |
+- Plan: **1K medium = 0.2 credits**. 15 stills = **3.0 credits** (was 12).
+- Long videos: one still for about every 25 s. 30 minutes = about 72 stills = about 15 credits. With reuse, less.
+- 1K stills are slightly soft at 1080p. The film step adds light grain and slow camera moves, which hides it. If a still is too soft, use TopView upscale for that one still only (price quoted first).
+- Voice test (10 s) and full voice track: vidIQ voiceover. Price not known yet. I quote before I run it.
 
 ## Known risks
 - Character faces may drift between stills. The Still Maker checks each still against the sheets and redoes only bad ones (new quote and new yes).
