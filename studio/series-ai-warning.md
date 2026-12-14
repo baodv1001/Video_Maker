@@ -4,7 +4,7 @@ Source is long. We split it into 8 short episodes (about 6 min each, about 48 mi
 | Ep | Working title | Main idea | Source part | New guest idea |
 |---|---|---|---|---|
 | ep001 | The cracked bridge (overview) | 5 signs + 3 actions | whole talk | Dr. Khoa Trần (done) |
-| ep002 | 50 years in 3 months | Maths wins, AI doing AI research, fast "hockey stick" growth, a review report that was not published (speaker claim) | 00:08–00:12, 00:36–00:40, 00:46 | A mathematician or lab engineer |
+| ep002 | 50 years in 3 months | Maths wins, AI doing AI research, fast "hockey stick" growth, a review report that was not published (speaker claim) | 00:08–00:12, 00:36–00:40, 00:46 | Dr. Khoa again (user decision: reuse cast and voices for ep001 and ep002) |
 | ep003 | Why do they keep building? | Race, money, hope for cures, "if not us, then others", what insiders say in private | 00:14–00:20, 00:42–00:44, 00:50–00:56 | An ex-industry insider (fictional, no real company names) |
 | ep004 | Grown, not built | Black-box minds, parent and child, the impossible-task test, lock-pick story | 00:32, 01:02–01:04, 01:20–01:22 | A teacher or child psychologist |
 | ep005 | The leash and the switch | A smart system does not stay on a leash; "just unplug it"; "keep it in a box"; can it already be loose? | 00:24, 00:34, 01:14, 01:44 | A security engineer |

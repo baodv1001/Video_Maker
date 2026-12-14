@@ -1,5 +1,5 @@
-# Guest ep002: Giáo sư Hà Minh Quân (fictional)
-- Role: mathematician and teacher. Warm, patient, explains with bags and building blocks. Careful: always says "theo lời kể" and "tôi chưa thể kiểm chứng".
-- Look (to be approved as a TopView sheet, 0.8 credits, style reference = Linh sheet and Khoa sheet): Vietnamese man about 62, short silver-white hair, neat short white beard, NO glasses (so he is different from Dr. Khoa), deep navy knitted vest over a light blue collared shirt, sleeves rolled once, grey trousers, chalk dust on the fingers, kind eyes with laugh lines. Palette: navy and warm grey. No brown cardigan, no white or jade green.
-- Height: a little taller than Linh, same as Khoa.
-- Voice: a Vietnamese male voice, deeper and slower than Khoa, picked by the user by ear (vidIQ list). Not yet chosen.
+# Guest ep002: Dr. Khoa Trần again (same character and voice as ep001)
+- User decision: ep001 and ep002 come from the same source talk, so we reuse the cast and voices.
+- Sheet: `studio/review/guest-ep001-topview.png`. Voice: Ninh Đôn (vidIQ, voiceId aN7cv9yXNrfIR87bDmyD). Host: Linh, Kiều Linh (qByVAGjXwGlkcRDJoiHg). See `studio/voices.md`.
+- Look keywords: Vietnamese man about 48, short grey-black hair with side part, round dark-rimmed glasses, warm brown wool cardigan, cream collared shirt, dark grey trousers. Warm brown and amber palette.
+- In this episode he explains the maths news in simple words. Linh calls him "tiến sĩ".
