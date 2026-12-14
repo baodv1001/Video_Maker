@@ -20,3 +20,9 @@ Lines S01, T2, T6 and S14 are clear and complete. No change.
 - "dân cử" is a formal word, but it is common in news. Alternative: "người đại diện của bạn trong chính quyền".
 - Linh is from the south and Khoa from the north (voices). The words used are neutral. No dialect words.
 - T4 and T8 are now a little longer. Check the timing in the draft.
+
+## Round 2: more detail (user: "feels thin")
+- Each Khoa turn now has 2 to 3 extra details from `brief.md`: expert disagreement (10% to 90%+), "open for 160+ years", doubling money, parent and child, black box, camera comparison, self-copying data centre idea, fast copying, car and plane safety laws, pressure on politicians.
+- All new claims are still marked as opinions ("theo lời kể", "có người cho rằng"). No new facts outside the brief. Still no harmful detail in T8.
+- Length: about 5,200 characters, about 5.2 minutes of voice (test rate: 261 characters = 15.6 s), plus music at the end. Fits the 6 minute plan. Old script was about 3,650 characters (3.6 min), too short for the shot table.
+- Estimated voice cost: about 55 vidIQ credits (1 credit per 100 characters, per turn rounded up). Balance: 187.
