@@ -28,37 +28,37 @@
 ## Script (Vietnamese). Same lines as the audio. Rules: short sentences, claims marked as opinions.
 
 **S01 — Linh (lời dẫn mở đầu)**
-Hãy tưởng tượng năm mươi năm làm việc của cả một ngành toán học, được gói lại trong ba tháng. Nếu máy làm được điều đó với toán, thì việc gì sẽ đến sau? Hôm nay, chúng ta nói chuyện với một nhà toán học, để hiểu vì sao nhiều người đang lo.
+Hãy tưởng tượng năm mươi năm làm việc của cả một ngành toán học, gói gọn trong ba tháng. Nếu máy làm được điều đó với toán, thì việc gì sẽ đến sau? Hôm nay, chúng ta nói chuyện với một nhà toán học, để hiểu vì sao nhiều người đang lo.
 
-**T1** — Linh: Thưa giáo sư, nghe nói một bài toán rất nổi tiếng vừa được máy giải. Bài toán ấy khó đến mức nào?
+**T1** — Linh: Thưa giáo sư, nghe nói một bài toán rất nổi tiếng vừa được máy giải xong. Bài toán ấy khó đến mức nào?
 Quân: Theo lời kể, đó là một bài toán bỏ ngỏ hơn một trăm sáu mươi năm. Nhiều nhà toán học xem nó là đỉnh núi khó nhất. Có người từng nói rằng phải ba mươi lăm đến năm mươi năm nữa mới có lời giải. Vậy mà theo lời kể, máy đã chứng minh nó chỉ trong một thời gian rất ngắn. Tôi chưa thể kiểm chứng chuyện này. Nhưng nếu đúng, đó là một tin rất lớn.
 
 **T2** — Linh: Bài toán ấy nói về điều gì? Xin giáo sư giải thích thật đơn giản.
-Quân: Nó nói về số nguyên tố. Số nguyên tố giống như những viên gạch nhỏ nhất để xây nên mọi con số. Số sáu là một cái túi đựng hai viên gạch: hai và ba. Số chín là một cái túi đựng hai viên ba. Còn số nguyên tố chỉ có một viên của riêng nó. Người ta hỏi: những viên gạch ấy nằm rải đều, hay có lúc dày, lúc thưa như những làn sóng? Theo lời kể, máy đã chứng minh là không có những làn sóng bất thường ấy.
+Quân: Nó nói về số nguyên tố. Số nguyên tố giống như những viên gạch nhỏ nhất để xây nên mọi con số. Số sáu là một cái túi đựng hai viên gạch: hai và ba. Số chín là một cái túi đựng hai viên ba. Còn số nguyên tố là cái túi chỉ có một viên của riêng nó. Người ta hỏi: các số nguyên tố nằm rải đều, hay có lúc dày, lúc thưa như những làn sóng? Theo lời kể, máy đã chứng minh là không có những làn sóng bất thường ấy.
 
 **T3** — Linh: Chỉ một bài toán thì chưa nói lên nhiều. Còn gì nữa không?
-Quân: Theo lời kể, không chỉ một. Từ mấy tháng nay, hàng trăm bài toán khó khác cũng đã được giải với sự giúp đỡ của máy. Có người nói rằng nếu gom hết kết quả của ba tháng qua lại, thì đó là khối lượng toán học của cả nửa thế kỷ. Nếu con người làm ra chừng đó trong năm mươi năm, chúng ta sẽ nói đó là một nửa thế kỷ rất tốt đẹp. Máy làm trong ba tháng.
+Quân: Theo lời kể, không chỉ một. Từ mấy tháng nay, nhiều bài toán khó khác cũng đã được giải nhờ máy giúp. Có người nói rằng, cộng hết kết quả của ba tháng qua, ta được khối lượng toán học của cả nửa thế kỷ. Con người phải mất chừng năm mươi năm mới làm được bằng đó. Máy làm trong ba tháng.
 
 **T4** — Linh: Toán học thì liên quan gì đến sự an toàn của chúng ta?
-Quân: Máy thường giỏi trước ở những việc dễ kiểm tra đúng sai. Toán đứng đầu danh sách. Sau toán là lập trình. Rồi đến việc nghiên cứu chính trí tuệ nhân tạo. Nếu năm nay là một thập kỷ toán học mỗi tháng, thì năm sau có thể là một thập kỷ nghiên cứu về chính máy mỗi tháng. Đó là điều làm một số chuyên gia lo. Đây là cách nhìn của họ, không phải điều chắc chắn.
+Quân: Máy thường giỏi trước ở những việc dễ kiểm tra đúng sai. Toán đứng đầu danh sách. Sau toán là lập trình. Rồi đến việc nghiên cứu chính trí tuệ nhân tạo. Hôm nay máy làm xong mười năm toán trong một tháng. Mai kia, máy có thể làm xong mười năm nghiên cứu về chính máy, cũng trong một tháng. Đó là điều làm một số chuyên gia lo. Đây là cách nhìn của họ, không phải điều chắc chắn.
 
-**T5** — Linh: Giả sử máy làm được mười năm nghiên cứu trong ba tháng. Chuyện gì sẽ đến tiếp theo?
-Quân: Một cái máy tiến bộ hơn mười năm sẽ làm nghiên cứu nhanh hơn. Nó lại tạo ra một cái máy còn giỏi hơn nữa. Cứ thế, vòng lặp quay nhanh dần. Có người tính rằng, nếu xu hướng này tiếp tục, thì chỉ trong khoảng sáu đến mười tám tháng, sẽ có những máy thông minh hơn con người rất nhiều. Họ cũng nói rằng họ hy vọng điều đó không xảy ra, và không có gì bảo đảm nó sẽ xảy ra.
+**T5** — Linh: Giả sử máy làm được mười năm nghiên cứu trong một tháng. Chuyện gì sẽ đến tiếp theo?
+Quân: Một cái máy giỏi hơn sẽ làm nghiên cứu nhanh hơn. Nhờ vậy, nó tạo ra một cái máy còn giỏi hơn nữa. Cứ thế, mỗi vòng lại nhanh hơn vòng trước. Có người tính rằng, nếu chúng ta không may, chỉ trong khoảng sáu đến mười tám tháng sẽ có những máy thông minh hơn con người rất nhiều. Người ấy cũng nói ông hy vọng điều này không xảy ra. Đây chỉ là dự đoán, không phải điều chắc chắn.
 
 **T6** — Linh: Vì sao tốc độ lại có thể tăng nhanh đến thế?
-Quân: Hãy nghĩ đến một khoản tiền nhân đôi. Lần đầu mất một năm. Nhưng lần sau, nhờ máy giỏi hơn giúp sức, chỉ mất sáu tháng. Rồi ba tháng. Rồi sáu tuần. Rồi ba tuần. Không chỉ giá trị nhân đôi, mà thời gian để nhân đôi cũng ngắn lại. Đường đi lên gần như dựng đứng. Tất nhiên, ngoài đời có giới hạn của vật lý. Nhưng giới hạn ấy có thể còn rất xa.
+Quân: Hãy nghĩ đến một khoản tiền cứ nhân đôi. Với sức mạnh của máy, chuyện có thể giống vậy. Lần đầu mất một năm để nhân đôi. Lần sau, nhờ máy giỏi hơn giúp sức, chỉ mất sáu tháng. Rồi ba tháng. Rồi sáu tuần. Rồi ba tuần. Không chỉ giá trị nhân đôi, mà thời gian để nhân đôi cũng ngắn lại. Đường đi lên gần như dựng đứng. Tất nhiên, ngoài đời có giới hạn của vật lý. Nhưng giới hạn ấy có thể còn rất xa.
 
-**T7** — Linh: Vậy cần thêm một đột phá mới, hay chỉ cần những máy hiện nay?
-Quân: Điều đáng lo là có thể không cần đột phá nào nữa. Có lẽ chỉ cần bảo máy hiện nay: hãy giúp tôi làm ra một cái máy tốt hơn. Có tin đồn rằng một số công ty đã làm vậy. Theo lời kể, một nhóm đánh giá độc lập đã xem số liệu và viết một bản báo cáo dài sáu mươi trang. Nhưng công ty không cho công bố. Chúng ta chưa thể kiểm chứng. Nhưng sự thiếu minh bạch ấy tự nó đã là một vấn đề.
+**T7** — Linh: Vậy cần thêm một phát minh mới, hay chỉ cần những máy hiện nay?
+Quân: Điều đáng lo là có thể không cần phát minh nào nữa. Có lẽ chỉ cần bảo máy hiện nay: hãy giúp tôi làm ra một cái máy tốt hơn. Có tin đồn rằng một số công ty đã làm vậy. Theo lời kể, một nhóm độc lập bên ngoài đã viết một bản báo cáo dài sáu mươi trang về chuyện này. Nhưng công ty ấy không cho công bố. Chúng ta chưa thể kiểm chứng. Nhưng việc giấu kín như vậy tự nó đã là một vấn đề.
 
 **T8** — Linh: Còn những người không lo ngại thì nói gì?
-Quân: Có hai nhóm. Nhóm thứ nhất cho rằng trí tuệ nhân tạo chỉ là một công nghệ bình thường, và sẽ không vượt con người trong nhiều thế kỷ. Nhóm thứ hai cho rằng chi phí xây dựng quá lớn, nên không bền. Tôi tôn trọng những ý kiến đó. Tôi chỉ nghĩ thế này: nếu họ đúng, chúng ta mất rất ít khi kiểm tra kỹ. Nếu họ sai, chúng ta mất rất nhiều khi không kiểm tra.
+Quân: Có hai nhóm. Nhóm thứ nhất cho rằng trí tuệ nhân tạo chỉ là một công nghệ bình thường, và sẽ không vượt con người trong nhiều thế kỷ. Nhóm thứ hai cho rằng xây máy quá tốn kém, nên không thể kéo dài. Tôi tôn trọng những ý kiến đó. Tôi chỉ nghĩ thế này: nếu họ đúng, chúng ta mất rất ít khi kiểm tra kỹ. Nếu họ sai, chúng ta mất rất nhiều khi không kiểm tra.
 
 **T9** — Linh: Người bình thường nên rút ra điều gì từ câu chuyện này?
-Quân: Ba điều. Một, đừng chỉ nhìn chiếc máy hôm nay, hãy nhìn đà tiến của nó. Hai, hỏi những câu đơn giản: ai kiểm tra, và kết quả có được công bố không. Ba, đừng hoảng sợ, cũng đừng bỏ qua. Người hiểu rõ vấn đề thì bình tĩnh hơn người chỉ nghe tin đồn.
+Quân: Ba điều. Một, đừng chỉ nhìn chiếc máy hôm nay, hãy nhìn hướng nó đang đi. Hai, hỏi những câu đơn giản: ai kiểm tra, và kết quả có được công bố không. Ba, đừng hoảng sợ, cũng đừng bỏ qua. Người hiểu rõ vấn đề thì bình tĩnh hơn người chỉ nghe tin đồn.
 
 **T10** — Linh: Giáo sư muốn nhắn gì để kết thúc?
-Quân: Cả đời làm toán, tôi học được rằng một bài toán khó thường cần thời gian và sự kiên nhẫn. Nếu máy làm xong chỉ trong vài tháng, chúng ta nên dừng lại và hỏi: ai đang cầm lái, và chúng ta có kịp học cách điều khiển không? Tôi hy vọng con người vẫn còn thời gian. Hãy dùng nó cho tốt.
+Quân: Cả đời làm toán, tôi học được rằng một bài toán khó thường cần thời gian và sự kiên nhẫn. Nếu máy làm xong chỉ trong vài tháng, chúng ta nên dừng lại và hỏi: ai đang cầm lái, và chúng ta có kịp học cách điều khiển không? Tôi hy vọng con người vẫn còn thời gian. Hãy dùng thời gian ấy cho tốt.
 
 **S12 — Linh (lời dẫn kết)**
 Cảm ơn bạn đã xem. Đây là một câu chuyện được dựng lại. Các nhận định thuộc về người trong nguồn, chưa phải sự thật đã được kiểm chứng. Nhân vật là hình ảnh do trí tuệ nhân tạo tạo ra. Lần sau: vì sao các công ty vẫn tiếp tục xây, dù biết có rủi ro? Hẹn gặp lại bạn.
