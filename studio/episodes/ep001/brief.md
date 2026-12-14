@@ -59,7 +59,7 @@ Host Linh asks. Guest answers (fictional). Target length: **360 s (6 min)**, 12 
 - Opening: a bridge at dawn with a crack in one wall (speaker's bridge comparison).
 - Ending: Linh with white tulips on a lit street. Same place as the opening bridge, now repaired.
 
-## Open decisions for the user
-1. **Language**: English or Vietnamese for voice and captions?
-2. **Length**: 6 min (recommended: about 14–18 stills) or shorter 3 min?
-3. Keep the "no self-harm details" rule? (Recommended: yes.)
+## Decisions (user, confirmed)
+1. Language: **Vietnamese** (voice and captions). The script is written in English here. The Video Builder must write the final Vietnamese script and check the voice supports Vietnamese.
+2. Length: **6 minutes** (about 14 to 18 stills).
+3. Self-harm details: **skip** (confirmed).
