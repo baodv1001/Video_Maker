@@ -12,3 +12,6 @@
 ## Soft 3D version (TopView, v1)
 - Image: `studio/review/linh-topview-v1.png` (2736x1536) and `.jpg` preview. Model GPT Image 2, from the user's photo. Cost 0.8 credits.
 - Use this as the style reference for Linh in all new images. The code rig (`cast.html`) stays as a fallback for fast drafts.
+
+## Voice
+Kiều Linh (vidIQ, voiceId qByVAGjXwGlkcRDJoiHg). See `studio/voices.md`.
